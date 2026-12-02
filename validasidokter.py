@@ -8,7 +8,7 @@ import requests
 import streamlit as st
 
 # nomor baris di luar yang merah, kalau mau ikut ditampilkan. contoh: [42, 163, 164, 204, 210]
-BARIS_TAMBAHAN = [210]
+BARIS_TAMBAHAN = [42, 163, 164, 204, 210]
 
 DOKTER_1 = "dr. Meidyta"
 DOKTER_2 = "dr. Dyah"
